@@ -17,7 +17,7 @@ content:
         type: select
         list: true
         options:
-          values: [Stocks, ETF, Mutual-Funds, Bonds, Currency, FnO, Algo-Trading, Wealth-Management]
-      - { name: author, label: Author, type: string, default: FreshMint Wealth }
+          values: [stocks, etf, mutual-funds, bonds, currency, fno, algo-trading, wealth-management]
+      - { name: author, label: Author, type: string, default: DFreshMint }
       - { name: image, label: Cover image, type: image }
       - { name: body, label: Body, type: rich-text }
