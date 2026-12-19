@@ -1,0 +1,4 @@
+<header class="top"><div class="wrap bar">
+<a class="logo" href="{{ '/' | relative_url }}">DFreshMint<span>Wealth</span></a>
+<nav>{% for s in site.sections %}<a href="{{ '/categories/' | append: s.slug | append: '/' | relative_url }}">{{ s.name }}</a>{% endfor %}<a href="{{ '/tools/' | relative_url }}">Tools</a></nav>
+</div></header>

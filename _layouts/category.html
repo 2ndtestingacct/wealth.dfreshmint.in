@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{% assign sec = site.sections | where: "slug", page.slug | first %}
+<section class="cathead"><h1>{{ sec.icon }} {{ sec.name }}</h1><p>{{ sec.blurb }}</p></section>
+{% assign posts = site.categories[page.slug] %}
+{% if posts %}<div class="grid">{% for post in posts %}{% include card.html post=post %}{% endfor %}</div>
+{% else %}<p class="empty">No stories here yet. Check back soon.</p>{% endif %}

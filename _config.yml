@@ -1,0 +1,23 @@
+title: DFreshMint Wealth
+tagline: Markets, money and wealth, made clear
+description: News, analysis and tools for stocks, ETFs, mutual funds, bonds, currency, F&O, trading, algo trading and complete wealth management.
+url: https://wealth.dfreshmint.in
+baseurl: ""
+timezone: Asia/Kolkata
+permalink: /:categories/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+sections:
+  - { slug: stocks, name: Stocks, icon: "📈", blurb: "Equity markets, results, IPOs and stock ideas." }
+  - { slug: etf, name: ETFs, icon: "🧺", blurb: "Index funds and exchange-traded funds." }
+  - { slug: mutual-funds, name: Mutual Funds, icon: "🏦", blurb: "SIPs, fund reviews and category picks." }
+  - { slug: bonds, name: Bonds, icon: "📜", blurb: "G-Secs, corporate bonds, yields and fixed income." }
+  - { slug: currency, name: Currency, icon: "💱", blurb: "Rupee, forex and global currency moves." }
+  - { slug: fno, name: Futures & Options, icon: "⚖️", blurb: "Derivatives, option chains and strategies." }
+  - { slug: investments, name: Investments, icon: "🌱", blurb: "Long-term investing and asset allocation." }
+  - { slug: trading, name: Trading, icon: "⚡", blurb: "Intraday, swing and positional trading." }
+  - { slug: algo-trading, name: Algo Trading, icon: "🤖", blurb: "Automated strategies, APIs and backtesting." }
+  - { slug: wealth-management, name: Wealth Management, icon: "🏛️", blurb: "Goals, tax, insurance, retirement and estate planning." }
+exclude: [README.md, .pages.yml]

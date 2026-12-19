@@ -1,0 +1,6 @@
+{% assign p = include.post %}{% assign s = site.sections | where: "slug", p.categories[0] | first %}
+<a class="card" href="{{ p.url | relative_url }}">
+<span class="tag">{{ s.icon }} {{ s.name }}</span>
+<h3>{{ p.title }}</h3>
+<p>{{ p.excerpt | strip_html | truncatewords: 26 }}</p>
+<span class="meta">{{ p.date | date: "%d %b %Y" }}</span></a>

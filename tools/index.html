@@ -1,0 +1,36 @@
+---
+layout: default
+title: Wealth Tools
+permalink: /tools/
+---
+<section class="cathead"><h1>🧮 Wealth Tools</h1><p>Plan SIPs, lump sums and goals. Everything runs in your browser; nothing is stored.</p></section>
+<div class="grid">
+<div class="tool"><h3>SIP calculator</h3>
+<label>Monthly SIP (₹)</label><input id="sa" type="number" value="10000">
+<label>Expected return (% a year)</label><input id="sr" type="number" value="12">
+<label>Years</label><input id="sy" type="number" value="15">
+<div class="out" id="so"></div></div>
+<div class="tool"><h3>Lump sum calculator</h3>
+<label>Amount (₹)</label><input id="la" type="number" value="500000">
+<label>Expected return (% a year)</label><input id="lr" type="number" value="10">
+<label>Years</label><input id="ly" type="number" value="10">
+<div class="out" id="lo"></div></div>
+<div class="tool"><h3>Goal planner</h3>
+<label>Goal amount today (₹)</label><input id="ga" type="number" value="2500000">
+<label>Inflation (% a year)</label><input id="gi" type="number" value="6">
+<label>Expected return (% a year)</label><input id="gr" type="number" value="12">
+<label>Years</label><input id="gy" type="number" value="10">
+<div class="out" id="go"></div></div>
+</div>
+<script>
+const f=n=>'₹'+Math.round(n).toLocaleString('en-IN'),v=id=>+document.getElementById(id).value;
+function sip(a,r,y){const i=r/1200,n=y*12;return i?a*((Math.pow(1+i,n)-1)/i)*(1+i):a*n}
+function calc(){
+ const s=sip(v('sa'),v('sr'),v('sy')),inv=v('sa')*v('sy')*12;
+ so.innerHTML=`Invested ${f(inv)}<br>Value <b>${f(s)}</b><br>Gain ${f(s-inv)}`;
+ const l=v('la')*Math.pow(1+v('lr')/100,v('ly'));lo.innerHTML=`Value <b>${f(l)}</b><br>Gain ${f(l-v('la'))}`;
+ const tgt=v('ga')*Math.pow(1+v('gi')/100,v('gy')),per=tgt/sip(1,v('gr'),v('gy'));
+ go.innerHTML=`Future cost ${f(tgt)}<br>Monthly SIP needed <b>${f(per)}</b>`;
+}
+document.querySelectorAll('.tool input').forEach(e=>e.oninput=calc);calc();
+</script>

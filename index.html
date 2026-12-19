@@ -1,0 +1,12 @@
+---
+layout: default
+title: Home
+---
+<section class="hero-band">
+<h1>Markets, money and wealth, made clear.</h1>
+<p>{{ site.description }}</p>
+</section>
+<h2 class="sec">Latest</h2>
+<div class="grid">{% for post in site.posts limit:9 %}{% include card.html post=post %}{% endfor %}</div>
+<h2 class="sec">Explore</h2>
+<div class="sections">{% for s in site.sections %}<a class="sbox" href="{{ '/categories/' | append: s.slug | append: '/' | relative_url }}"><b>{{ s.icon }} {{ s.name }}</b><span>{{ s.blurb }}</span></a>{% endfor %}</div>
