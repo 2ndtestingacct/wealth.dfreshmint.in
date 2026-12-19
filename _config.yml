@@ -1,6 +1,6 @@
 title: DFreshMint Wealth
 tagline: Markets, money and wealth, made clear
-description: News, analysis and tools for stocks, ETFs, mutual funds, bonds, currency, F&O, trading, algo trading and complete wealth management.
+description: News, analysis and tools for stocks, ETFs, mutual funds, bonds, currency, F&O, algo trading and complete wealth management.
 url: https://wealth.dfreshmint.in
 baseurl: ""
 timezone: Asia/Kolkata
@@ -16,8 +16,6 @@ sections:
   - { slug: bonds, name: Bonds, icon: "📜", blurb: "G-Secs, corporate bonds, yields and fixed income." }
   - { slug: currency, name: Currency, icon: "💱", blurb: "Rupee, forex and global currency moves." }
   - { slug: fno, name: Futures & Options, icon: "⚖️", blurb: "Derivatives, option chains and strategies." }
-  - { slug: investments, name: Investments, icon: "🌱", blurb: "Long-term investing and asset allocation." }
-  - { slug: trading, name: Trading, icon: "⚡", blurb: "Intraday, swing and positional trading." }
   - { slug: algo-trading, name: Algo Trading, icon: "🤖", blurb: "Automated strategies, APIs and backtesting." }
   - { slug: wealth-management, name: Wealth Management, icon: "🏛️", blurb: "Goals, tax, insurance, retirement and estate planning." }
-exclude: [README.md, .pages.yml]
+exclude: [README.md, .pages.yml, SECURITY.md]

@@ -9,7 +9,7 @@ DFreshMint Wealth is your home for clear, practical coverage of the markets and 
 
 - **Stocks, ETFs and mutual funds:** news, explainers and category deep-dives.
 - **Bonds and currency:** yields, the rupee and fixed-income ideas.
-- **Futures, options and trading:** strategies, risk management and market structure.
+- **Futures and options:** strategies, risk management and market structure.
 - **Algo trading:** APIs, backtesting and building your own systems.
 - **Wealth management:** goals, tax, insurance, retirement and estate planning.
 
